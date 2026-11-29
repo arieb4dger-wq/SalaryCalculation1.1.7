@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r7"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
+<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r8"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
 <script type="text/plain" id="src-id"><!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#4a6678">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"><title>Salary Calculation Rev 1.7.0</title>
@@ -825,6 +825,17 @@ html:not(.pm) .tabs .tab.add::before{content:'+';font-size:24px!important;font-w
 html:not(.pm) .tabs .tabscroll{margin:0!important;padding:0 2px!important;gap:4px!important;scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent 100%)}
 html:not(.pm) .tabs .tab{scroll-snap-align:center;flex:none}
 html:not(.pm) .tabs .tab.tabsum{flex:none}
+}
+/* revisi 7: teks cincin tepat di tengah; tombol + bulat & center */
+@media screen{
+html:not(.pm) .hring .mid,html:not(.pm) .ringw .rmid{display:flex!important;flex-direction:column;align-items:center!important;justify-content:center!important;text-align:center!important;padding:0!important}
+html:not(.pm) .hring .mid small,html:not(.pm) .rmid small{display:block;width:62%;max-width:62%;margin:2px auto 0!important;text-align:center!important;font-size:10px!important;line-height:1.2}
+}
+@media screen and (max-width:900px){
+html:not(.pm) .tabs{align-items:center!important}
+html:not(.pm) .tabs .tab.add{width:42px!important;height:42px!important;min-width:42px;border-radius:50%!important;margin:0 2px 0 0!important;align-self:center!important;padding:0!important;border:0!important;font-size:0!important;line-height:0;display:block!important;
+ background:linear-gradient(#fff,#fff) center/16px 2.2px no-repeat,linear-gradient(#fff,#fff) center/2.2px 16px no-repeat,var(--grad)!important;box-shadow:0 6px 14px -6px var(--g1)}
+html:not(.pm) .tabs .tab.add::before,html:not(.pm) .tabs .tab.add::after{content:none!important;display:none!important}
 }
 @page{size:A4 landscape;margin:0}
 @media print{
@@ -2429,6 +2440,17 @@ html:not(.pm) .tabs .tab.add::before{content:'+';font-size:24px!important;font-w
 html:not(.pm) .tabs .tabscroll{margin:0!important;padding:0 2px!important;gap:4px!important;scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent 100%)}
 html:not(.pm) .tabs .tab{scroll-snap-align:center;flex:none}
 html:not(.pm) .tabs .tab.tabsum{flex:none}
+}
+/* revisi 7: teks cincin tepat di tengah; tombol + bulat & center */
+@media screen{
+html:not(.pm) .hring .mid,html:not(.pm) .ringw .rmid{display:flex!important;flex-direction:column;align-items:center!important;justify-content:center!important;text-align:center!important;padding:0!important}
+html:not(.pm) .hring .mid small,html:not(.pm) .rmid small{display:block;width:62%;max-width:62%;margin:2px auto 0!important;text-align:center!important;font-size:10px!important;line-height:1.2}
+}
+@media screen and (max-width:900px){
+html:not(.pm) .tabs{align-items:center!important}
+html:not(.pm) .tabs .tab.add{width:42px!important;height:42px!important;min-width:42px;border-radius:50%!important;margin:0 2px 0 0!important;align-self:center!important;padding:0!important;border:0!important;font-size:0!important;line-height:0;display:block!important;
+ background:linear-gradient(#fff,#fff) center/16px 2.2px no-repeat,linear-gradient(#fff,#fff) center/2.2px 16px no-repeat,var(--grad)!important;box-shadow:0 6px 14px -6px var(--g1)}
+html:not(.pm) .tabs .tab.add::before,html:not(.pm) .tabs .tab.add::after{content:none!important;display:none!important}
 }
 @page{size:A4 landscape;margin:0}
 @media print{
