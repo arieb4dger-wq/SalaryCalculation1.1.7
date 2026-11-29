@@ -807,6 +807,12 @@ html:not(.pm) body{font-optical-sizing:auto;letter-spacing:-.005em}
 b,strong{font-weight:700}
 .slip .row b,.bill .row b{font-weight:600}
 @media screen and (min-width:1280px){html:not(.pm) .sumtab th,html:not(.pm) .sumtab td{font-size:clamp(11px,.9vw,13px)!important;padding-left:4px!important;padding-right:4px!important}}
+/* revisi 5: cincin & tombol tambah di HP */
+@media screen{
+html:not(.pm) .rmid small,html:not(.pm) .hring .mid small{font-size:10.5px!important;line-height:1.2;max-width:74%;overflow-wrap:anywhere}
+html:not(.pm) .rmid b{font-size:22px;font-weight:600}
+}
+@media screen and (max-width:900px){html:not(.pm) .tabs .tab.add{font-size:0!important}}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
@@ -2392,6 +2398,12 @@ html:not(.pm) body{font-optical-sizing:auto;letter-spacing:-.005em}
 b,strong{font-weight:700}
 .slip .row b,.bill .row b{font-weight:600}
 @media screen and (min-width:1280px){html:not(.pm) .sumtab th,html:not(.pm) .sumtab td{font-size:clamp(11px,.9vw,13px)!important;padding-left:4px!important;padding-right:4px!important}}
+/* revisi 5: cincin & tombol tambah di HP */
+@media screen{
+html:not(.pm) .rmid small,html:not(.pm) .hring .mid small{font-size:10.5px!important;line-height:1.2;max-width:74%;overflow-wrap:anywhere}
+html:not(.pm) .rmid b{font-size:22px;font-weight:600}
+}
+@media screen and (max-width:900px){html:not(.pm) .tabs .tab.add{font-size:0!important}}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
