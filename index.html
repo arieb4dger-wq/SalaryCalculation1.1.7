@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r14"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
+<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r17"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
 <script type="text/plain" id="src-id"><!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#4a6678">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"><title>Salary Calculation Rev 1.7.0</title>
@@ -867,6 +867,24 @@ html:not(.pm) .tabs .tab.on{box-shadow:0 2px 10px -3px rgba(20,26,32,.35)!import
 @media screen and (min-width:901px){
 html:not(.pm) .tabs .tab.add{margin:0 0 0 8px!important;align-self:center!important;height:36px!important;flex:none}
 }
+/* revisi 11: baris Cicilan Tetap di HP: nama | jumlah | bulan | x dalam 1 baris */
+@media screen and (max-width:700px){
+html:not(.pm) .step .cr{grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr) minmax(0,1.1fr) 24px!important;gap:5px!important;align-items:center}
+html:not(.pm) .step .cr>.cn{grid-column:auto!important}
+html:not(.pm) .step .cr input:not(.zz):not(.zy){font-size:clamp(11px,3.3cqw,13px)!important;padding-left:8px!important;padding-right:6px!important}
+html:not(.pm) .step .cr .rp input:not(.zz):not(.zy){padding-left:24px!important}
+html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){padding-left:8px!important;padding-right:4px!important;min-width:0}
+html:not(.pm) .step .cr input.cm::-webkit-calendar-picker-indicator{display:none}
+html:not(.pm) .step .cr .x,html:not(.pm) .step .cr button{width:24px!important;min-width:24px!important;padding:0!important;justify-self:center}
+}
+@media screen and (max-width:700px){html:not(.pm) .step .cr>.cm,html:not(.pm) .step .cr>input.cm{grid-column:auto!important;grid-row:auto!important}html:not(.pm) .step .cr>*{grid-row:auto!important}}
+@media screen and (max-width:700px){
+html:not(.pm) .step .cr{grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr) minmax(0,1.33fr) 22px!important;gap:4px!important}
+html:not(.pm) .step .cr input:not(.zz):not(.zy){font-size:clamp(10.5px,3.3cqw,13px)!important}
+html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){font-size:clamp(10.5px,3.2cqw,12.5px)!important;padding-left:7px!important;padding-right:2px!important;letter-spacing:-.01em}
+html:not(.pm) .step .cr .x,html:not(.pm) .step .cr button{width:22px!important;min-width:22px!important}
+}
+@media screen and (max-width:340px){html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){font-size:10px!important;padding-left:5px!important}}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
@@ -2512,6 +2530,24 @@ html:not(.pm) .tabs .tab.on{box-shadow:0 2px 10px -3px rgba(20,26,32,.35)!import
 @media screen and (min-width:901px){
 html:not(.pm) .tabs .tab.add{margin:0 0 0 8px!important;align-self:center!important;height:36px!important;flex:none}
 }
+/* revisi 11: baris Cicilan Tetap di HP: nama | jumlah | bulan | x dalam 1 baris */
+@media screen and (max-width:700px){
+html:not(.pm) .step .cr{grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr) minmax(0,1.1fr) 24px!important;gap:5px!important;align-items:center}
+html:not(.pm) .step .cr>.cn{grid-column:auto!important}
+html:not(.pm) .step .cr input:not(.zz):not(.zy){font-size:clamp(11px,3.3cqw,13px)!important;padding-left:8px!important;padding-right:6px!important}
+html:not(.pm) .step .cr .rp input:not(.zz):not(.zy){padding-left:24px!important}
+html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){padding-left:8px!important;padding-right:4px!important;min-width:0}
+html:not(.pm) .step .cr input.cm::-webkit-calendar-picker-indicator{display:none}
+html:not(.pm) .step .cr .x,html:not(.pm) .step .cr button{width:24px!important;min-width:24px!important;padding:0!important;justify-self:center}
+}
+@media screen and (max-width:700px){html:not(.pm) .step .cr>.cm,html:not(.pm) .step .cr>input.cm{grid-column:auto!important;grid-row:auto!important}html:not(.pm) .step .cr>*{grid-row:auto!important}}
+@media screen and (max-width:700px){
+html:not(.pm) .step .cr{grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr) minmax(0,1.33fr) 22px!important;gap:4px!important}
+html:not(.pm) .step .cr input:not(.zz):not(.zy){font-size:clamp(10.5px,3.3cqw,13px)!important}
+html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){font-size:clamp(10.5px,3.2cqw,12.5px)!important;padding-left:7px!important;padding-right:2px!important;letter-spacing:-.01em}
+html:not(.pm) .step .cr .x,html:not(.pm) .step .cr button{width:22px!important;min-width:22px!important}
+}
+@media screen and (max-width:340px){html:not(.pm) .step .cr input.cm:not(.zz):not(.zy){font-size:10px!important;padding-left:5px!important}}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
