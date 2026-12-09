@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r10"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
+<html lang="id"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta name="build" content="1.7.0-r14"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#4a6678"><title>Salary Calculation Rev 1.7.0</title><style id="bootcss">html{background:#f5f6f6}@media(prefers-color-scheme:dark){html:not([data-theme=light]){background:#0e1114}}html[data-theme=dark]{background:#0e1114}#boot{position:fixed;inset:0;display:grid;place-items:center}#boot i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 18px system-ui,sans-serif;font-style:normal;background:linear-gradient(135deg,#56707f,#6b7f8c);animation:bp .9s ease-in-out infinite alternate}@keyframes bp{to{opacity:.5;transform:scale(.92)}}</style><script>try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div id="boot"><i>Rp</i></div>
 <script type="text/plain" id="src-id"><!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#4a6678">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"><title>Salary Calculation Rev 1.7.0</title>
@@ -848,6 +848,25 @@ html:not(.pm) .step input:not([type=checkbox]):not([type=hidden]):not(.un):not(.
 html:not(.pm) .step select{font-size:15px!important;padding-left:12px!important;padding-right:30px!important;background-position:right 10px center!important}
 }
 @media screen and (max-width:700px){html:not(.pm) .step small.calc:empty{display:none!important}}
+/* revisi 9: bar sheet desktop berbentuk pil lembut, bukan kotak */
+@media screen and (min-width:901px){
+html:not(.pm) .top-in .tabs{background:var(--soft)!important;border-radius:999px!important;padding:5px 6px!important;box-shadow:inset 0 0 0 1px var(--line)!important;overflow:hidden}
+html:not(.pm) .top-in .tabs .tabscroll{border-radius:999px}
+}
+@media screen and (min-width:901px){
+html:not(.pm) .top-in .logo{flex:1 1 0!important;min-width:max-content;white-space:nowrap}
+html:not(.pm) .top-in .top-r{flex:1 1 0!important;min-width:max-content;justify-content:flex-end;white-space:nowrap}
+html:not(.pm) .top-in .tabs{flex:0 1 auto!important;min-width:0;max-width:100%;margin:0 auto}
+}
+/* revisi 10: tab aktif & ikon edit/hapus tepat di tengah (desktop) */
+@media screen and (min-width:901px){
+html:not(.pm) .tabs .tab{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:1!important}
+html:not(.pm) .tabs .tab .tx{display:inline-grid!important;place-items:center;width:18px;height:18px;line-height:1!important;margin:0 0 0 6px!important;padding:0!important;font-size:13px;transform:none!important;position:static!important}
+html:not(.pm) .tabs .tab.on{box-shadow:0 2px 10px -3px rgba(20,26,32,.35)!important}
+}
+@media screen and (min-width:901px){
+html:not(.pm) .tabs .tab.add{margin:0 0 0 8px!important;align-self:center!important;height:36px!important;flex:none}
+}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
@@ -2474,6 +2493,25 @@ html:not(.pm) .step input:not([type=checkbox]):not([type=hidden]):not(.un):not(.
 html:not(.pm) .step select{font-size:15px!important;padding-left:12px!important;padding-right:30px!important;background-position:right 10px center!important}
 }
 @media screen and (max-width:700px){html:not(.pm) .step small.calc:empty{display:none!important}}
+/* revisi 9: bar sheet desktop berbentuk pil lembut, bukan kotak */
+@media screen and (min-width:901px){
+html:not(.pm) .top-in .tabs{background:var(--soft)!important;border-radius:999px!important;padding:5px 6px!important;box-shadow:inset 0 0 0 1px var(--line)!important;overflow:hidden}
+html:not(.pm) .top-in .tabs .tabscroll{border-radius:999px}
+}
+@media screen and (min-width:901px){
+html:not(.pm) .top-in .logo{flex:1 1 0!important;min-width:max-content;white-space:nowrap}
+html:not(.pm) .top-in .top-r{flex:1 1 0!important;min-width:max-content;justify-content:flex-end;white-space:nowrap}
+html:not(.pm) .top-in .tabs{flex:0 1 auto!important;min-width:0;max-width:100%;margin:0 auto}
+}
+/* revisi 10: tab aktif & ikon edit/hapus tepat di tengah (desktop) */
+@media screen and (min-width:901px){
+html:not(.pm) .tabs .tab{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:1!important}
+html:not(.pm) .tabs .tab .tx{display:inline-grid!important;place-items:center;width:18px;height:18px;line-height:1!important;margin:0 0 0 6px!important;padding:0!important;font-size:13px;transform:none!important;position:static!important}
+html:not(.pm) .tabs .tab.on{box-shadow:0 2px 10px -3px rgba(20,26,32,.35)!important}
+}
+@media screen and (min-width:901px){
+html:not(.pm) .tabs .tab.add{margin:0 0 0 8px!important;align-self:center!important;height:36px!important;flex:none}
+}
 @page{size:A4 landscape;margin:0}
 @media print{
  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;overflow:visible!important}
